@@ -1,20 +1,20 @@
 {
-  "name": "datarobot_genai",
-  "package": "datarobot-genai",
-  "version": "1.0.0",
-  "title": "مكتبة datarobot_genai — مكتبة datarobot_genai للغة APL للغة APL",
-  "description": "مكتبة datarobot_genai للغة APL. كلمات عربية للغة APL تلف حزمة datarobot_genai.",
-  "entry": "datarobot_genai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datarobot-genai"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datarobot_genai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datarobot_genai"
+ "name": "datarobot_genai",
+ "package": "datarobot-genai",
+ "version": "1.0.0",
+ "title": "مكتبة datarobot_genai للغة APL",
+ "description": "مكتبة datarobot_genai للغة APL. كلمات عربية للغة APL تلف حزمة datarobot_genai.",
+ "entry": "datarobot_genai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datarobot-genai"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datarobot_genai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datarobot_genai"
 }
